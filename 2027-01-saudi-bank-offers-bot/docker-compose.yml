@@ -1,9 +1,0 @@
-services:
-  saudi-offers-bot:
-    build: .
-    container_name: saudi-bank-offers-bot
-    restart: unless-stopped
-    env_file:
-      - .env
-    volumes:
-      - ./data:/app/data
